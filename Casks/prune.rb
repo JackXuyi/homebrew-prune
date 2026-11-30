@@ -1,8 +1,8 @@
 cask "prune" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.18.0"
-  sha256 arm: "9eb83cdffe486f9b71691b3a950690c1c29cc07d37048eae1c4eb1100d1bf9a8", intel: "506c340c548f140c13bc96d76816bfae88c2a856cc4b9b7fe203dcaed600c940"
+  version "0.19.0"
+  sha256 arm: "f869a757ae11289f09285953c1525910ca91bf5f3a81b2a16013c864a49d9cd0", intel: "1358fc9695d133dfda6986143b5842235364a4e53dfcc45fbf865e72230d0fcb"
 
   url "https://github.com/JackXuyi/prune/releases/download/v#{version}/Prune_#{version}_#{arch}.dmg",
       verified: "github.com/JackXuyi/prune/"
