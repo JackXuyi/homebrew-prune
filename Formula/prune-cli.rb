@@ -2,8 +2,8 @@ class PruneCli < Formula
   desc "Local dev-machine health CLI (disk, memory, ports, network)"
   homepage "https://github.com/JackXuyi/prune"
   url "https://github.com/JackXuyi/prune/releases/download/v#{version}/Prune_CLI_#{version}_universal_macos.tar.gz"
-  version "0.19.1"
-  sha256 "9b138939d5dd3e676e3e1415780c98400408f88be8fcf49d4243ccbe3a4560bb"
+  version "0.19.2"
+  sha256 "38843836b03ec074ce51c4ecce9e2075f0dffea9999140fc76228cc1d8edd858"
 
   livecheck do
     url :stable
